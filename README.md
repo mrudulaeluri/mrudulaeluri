@@ -39,7 +39,7 @@ Additional academic and exploratory projects are available across my repositorie
 ---
 
 ### Technical Focus
-**Languages:** Java, Python, JavaScript, TypeScript, C++, Swift  
+**Languages:** Java, Python, JavaScript, TypeScript, C++, Swift, Matlab
 **Backend:** Spring Boot, Django, Node.js, REST APIs, Kafka  
 **Frontend:** React.js, HTML, CSS  
 **Databases:** PostgreSQL, MySQL, MongoDB  
