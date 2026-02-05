@@ -75,6 +75,6 @@ I am seeking full-time software engineering or full stack development roles wher
 
 ## Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/mrudula-eluri-3a8500250
+- LinkedIn: https://www.linkedin.com/in/mrudulaeluri
 - Email: elurimrudula@gmail.com  
 - GitHub: https://github.com/mrudulaeluri29
