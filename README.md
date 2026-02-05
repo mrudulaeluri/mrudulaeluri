@@ -15,7 +15,7 @@ I am particularly interested in:
 - Identifying performance bottlenecks, concurrency issues, and edge cases early in the design phase
 - Writing code that is readable, testable, and maintainable over time
 
-## Selected Projects
+## Featured Projects
 
 The following projects represent my strongest work and reflect how I design and build systems. Each repository includes a focused README with architecture decisions, implementation details, and setup instructions.
 
