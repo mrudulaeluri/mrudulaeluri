@@ -1,58 +1,80 @@
-### Hi, I am Mrudula!
+# Hi, I am Mrudula!
 
-I enjoy creating elegant solutions to complex problems. I pay close attention to details because reliability, performance, and clarity are what turn code into real software.
-I am a senior Computer Science undergraduate at Arizona State University with strong experience in backend and full stack development, distributed systems, and cloud-native applications.
+I am a senior Computer Science undergraduate at Arizona State University with a strong focus on building reliable, secure, and maintainable software systems. I enjoy creating elegant solutions to complex problems, and I pay close attention to details because reliability, performance, and clarity are what turn code into real software.
 
----
+My experience spans full stack web and mobile development, backend systems, databases, and low-level systems programming. I enjoy working across the stack, especially on backend-heavy systems where correctness and long-term maintainability matter.
 
-### How I Approach Software Engineering
-I like working on systems where correctness, scale, and long-term maintainability matter because performance, concurrency, and failure handling become just as important as functionality itself.
+## How I Approach Software Engineering
 
-I naturally gravitate toward:
-- Designing backend systems and APIs that are predictable, secure, and easy to extend
+I like working on systems where design tradeoffs matter and where performance, security, and failure handling are just as important as functionality itself. I focus on building software that behaves predictably under load and is easy for other engineers to understand and extend.
+
+I am particularly interested in:
+- Designing secure, extensible backend APIs and services
 - Building features end to end, from data modeling and backend logic to frontend integration
-- Identifying performance bottlenecks, concurrency issues, and failure scenarios, and designing solutions that address them
+- Implementing role-based access control and authentication correctly
+- Identifying performance bottlenecks, concurrency issues, and edge cases early in the design phase
+- Writing code that is readable, testable, and maintainable over time
 
----
+## Selected Projects
 
-### What I Have Been Building
-Below are selected projects that reflect how I think and build. Each repository contains a focused README with architecture decisions, implementation details, and setup instructions.
+The following projects represent my strongest work and reflect how I design and build systems. Each repository includes a focused README with architecture decisions, implementation details, and setup instructions.
 
-- **PatientConnect360**  
-  Full stack healthcare platform supporting patients, clinicians, caregivers, and administrators with secure role-based access.  
-  Repository: https://github.com/...
+### PatientConnect360
+A full stack web and mobile patient portal for home healthcare, supporting patients, clinicians, caregivers, and administrators.  
+Built with React (web), React Native (mobile), and a Node.js and Express backend with secure role-based access and encrypted authentication.  
+Repository: https://github.com/mrudulaeluri29/PatientConnect360
 
-- **SkillLedger**  
-  Career growth and skill verification platform focused on data integrity, analytics, and secure authentication.  
-  Repository: https://github.com/...
+### Membership Portal (ASP.NET)
+A role-based ASP.NET membership portal with secure authentication, authorization, and staff-managed workflows.  
+Focuses on backend security, server-side access control, and clean separation of concerns.  
+Repository: https://github.com/mrudulaeluri29/Membership-Portal-ASPNet
 
-- **Scalable Commerce Engine**  
-  High-concurrency inventory microservice designed to handle thousands of simultaneous requests with strong consistency guarantees.  
-  Repository: https://github.com/...
+### SkillLedger
+A secure, database-driven platform for internship verification, skill tracking, and role-based workflows.  
+Emphasizes data integrity, authentication, and structured approval pipelines.  
+Repository: https://github.com/mrudulaeluri29/skillledger
 
-- **AI-Powered Log Intelligence System**  
-  Distributed observability tool for ingesting, searching, and analyzing large volumes of system logs in real time.  
-  Repository: https://github.com/...
+### Linux Kernel IOCTL Module
+A Linux kernel module enabling block-level USB storage access using IOCTL and the Linux block abstraction.  
+Demonstrates low-level systems programming, kernel interfaces, and careful memory handling in C.  
+Repository: https://github.com/mrudulaeluri29/linux-kernel-ioctl-module
 
-Additional academic and exploratory projects are available across my repositories.
+### Autonomous LEGO EV3 Car
+A MATLAB-based control system for a LEGO EV3 vehicle supporting autonomous and manual driving modes.  
+Focuses on control logic, system modeling, and sensor-driven decision making.  
+Repository: https://github.com/mrudulaeluri29/Autonomous-Lego-Car-Project
 
----
+### Electric Vehicle Adoption Visualization
+An interactive D3.js data visualization exploring global electric vehicle adoption trends.  
+Focuses on data transformation, visual storytelling, and frontend interaction design.  
+Repository: https://github.com/mrudulaeluri29/electric-vehicle-revolution
 
-### Technical Focus
-**Languages:** Java, Python, JavaScript, TypeScript, C++, Swift, Matlab
-**Backend:** Spring Boot, Django, Node.js, REST APIs, Kafka  
-**Frontend:** React.js, HTML, CSS  
-**Databases:** PostgreSQL, MySQL, MongoDB  
-**Cloud and DevOps:** AWS, Docker, GitHub Actions, CI/CD  
-**Engineering Practices:** Clean Architecture, Microservices, RBAC, JWT, Async Processing, Agile
+## Technical Skills
 
----
+**Languages**  
+Java, Python, JavaScript, TypeScript, C, C++, MATLAB
 
-### What I Am Looking For
-I am seeking software engineering, software developer, and full stack developer roles where I can work on real production systems and contribute to building reliable, scalable, and well-designed software. I am especially interested in teams that value strong engineering fundamentals, thoughtful system design, and continuous learning.
+**Backend and Systems**  
+Node.js, Express, ASP.NET, REST APIs, Role-Based Access Control, Authentication and Authorization, Linux kernel modules
 
----
+**Frontend**  
+React, React Native, HTML, CSS, D3.js
 
-### Connect With Me
-LinkedIn: www.linkedin.com/in/mrudula-eluri-3a8500250  
-GitHub: https://github.com/mrudulaeluri29
+**Databases**  
+PostgreSQL, MySQL, MongoDB
+
+**Cloud and DevOps**  
+Docker, GitHub Actions, CI/CD pipelines, AWS fundamentals
+
+**Engineering Practices**  
+Clean architecture, secure coding practices, database-driven design, testing, version control
+
+## What I Am Looking For
+
+I am seeking full-time software engineering or full stack development roles where I can work on real production systems, learn from experienced engineers, and contribute to building reliable and well-designed software. I am especially interested in teams that value strong engineering fundamentals, thoughtful system design, and continuous learning.
+
+## Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/mrudula-eluri-3a8500250
+- Email: elurimrudula@gmail.com  
+- GitHub: https://github.com/mrudulaeluri29
