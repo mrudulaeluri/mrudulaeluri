@@ -28,14 +28,14 @@ Previously: Software Engineer Intern at Evolve HealthTech Solutions, working on 
 
 Each project has a full write-up on my portfolio covering the problem, the design decisions, the results and the bugs I hit.
 
-| Project | What it does | Results | Links |
-|---|---|---|---|
-| **SeatSafe** | Fault-tolerant ticket booking in Go: sharded, Raft-replicated, with two-phase commit across shards | 6,000 bookings/s at 7.7 ms p99 on AWS; 500 of 500 chaos runs with zero double bookings | [Write-up](https://mrudulaeluri.github.io/projects/seatsafe) · [Code](https://github.com/quorum-crew/seatsafe) |
-| **ClinicalRAG** | A cost-aware planner that decides which clinical sources a RAG system should query, and in what order | 2.1x answer accuracy over query-all RAG with 78% fewer tokens; planning 50x faster than an LLM router | [Write-up](https://mrudulaeluri.github.io/projects/clinicalrag) · [Code](https://github.com/clinrag-lab/ClinicalRAG-retrieval-planner) |
-| **Rap Sheet** | A medical device's FDA safety record by text message, built over 420,167 FDA reports | 0.93 precision finding deaths filed under the wrong category, on a blind hand-checked set | [Write-up](https://mrudulaeluri.github.io/projects/rap-sheet) · [Code](https://github.com/HackathonPrinceton/rapsheet) |
-| **PatientConnect360** | A role-secured patient portal for home-health care, with four roles over shared patient data | 1,091 tests in CI; 21 security bugs fixed; admin dashboard 51x faster | [Write-up](https://mrudulaeluri.github.io/projects/patientconnect360) · [Code](https://github.com/mrudulaeluri/PatientConnect360) |
-| **SkillLedger** | Tamper-evident career verification, with a hash-chained ledger enforced by PostgreSQL triggers | 0 chain forks under 64 concurrent approvals; deep feed pages 172x faster | [Write-up](https://mrudulaeluri.github.io/projects/skillledger) · [Code](https://github.com/mrudulaeluri/skillledger) |
-| **Linux Kernel Modules** | A block-device driver and a zombie-process reaper in C, tested under KASAN, lockdep and kmemleak | 4,228 → 0 kernel memory leaks; 1 MiB writes from 0.6 to 769 MB/s | [Write-up](https://mrudulaeluri.github.io/projects/linux-kernel-modules) · [Driver](https://github.com/mrudulaeluri/linux-kernel-ioctl-module) · [Reaper](https://github.com/mrudulaeluri/linux-zombie-process-killer) |
+| Project | What it does | Results |
+|---|---|---|
+| [**SeatSafe**](https://mrudulaeluri.github.io/projects/seatsafe) | Fault-tolerant ticket booking in Go: sharded, Raft-replicated, with two-phase commit across shards | 6,000 bookings/s at 7.7 ms p99 on AWS; 500 of 500 chaos runs with zero double bookings |
+| [**ClinicalRAG**](https://mrudulaeluri.github.io/projects/clinicalrag) | A cost-aware planner that decides which clinical sources a RAG system should query, and in what order | 2.1x answer accuracy over query-all RAG with 78% fewer tokens; planning 50x faster than an LLM router |
+| [**Rap Sheet**](https://mrudulaeluri.github.io/projects/rap-sheet) | A medical device's FDA safety record by text message, built over 420,167 FDA reports | 0.93 precision finding deaths filed under the wrong category, on a blind hand-checked set |
+| [**PatientConnect360**](https://mrudulaeluri.github.io/projects/patientconnect360) | A role-secured patient portal for home-health care, with four roles over shared patient data | 1,091 tests in CI; 21 security bugs fixed; admin dashboard 51x faster |
+| [**SkillLedger**](https://mrudulaeluri.github.io/projects/skillledger) | Tamper-evident career verification, with a hash-chained ledger enforced by PostgreSQL triggers | 0 chain forks under 64 concurrent approvals; deep feed pages 172x faster |
+| [**Linux Kernel Modules**](https://mrudulaeluri.github.io/projects/linux-kernel-modules) | A block-device driver and a zombie-process reaper in C, tested under KASAN, lockdep and kmemleak | 4,228 → 0 kernel memory leaks; 1 MiB writes from 0.6 to 769 MB/s |
 
 **Also on the portfolio:** [Freebie Radar](https://mrudulaeluri.github.io/projects/freebie-radar) (consent-first student agents) · [Carryover](https://mrudulaeluri.github.io/projects/carryover) (adaptive help for everyday life skills) · [RAG Systems Survey](https://mrudulaeluri.github.io/projects/rag-systems-survey) (survey paper)
 
