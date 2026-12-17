@@ -59,21 +59,11 @@ Also on the portfolio: [Freebie Radar](https://mrudulaeluri.github.io/projects/f
 
 ## Toolbox
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,go,ts,cpp,c,postgres,redis,pytorch,fastapi,spring,nodejs,react,nextjs,kafka,docker,kubernetes,terraform,aws,githubactions&perline=10" alt="Tech stack" />
-</p>
-
-<details>
-<summary><b>Full list</b></summary>
-<br>
-
 - **Languages:** Python, Java, Go, TypeScript, JavaScript, SQL, C, C++
 - **AI and ML:** PyTorch, Hugging Face Transformers, LangGraph, MCP, RAG, pgvector, FAISS, scikit-learn, Amazon Bedrock
 - **Backend and web:** FastAPI, Spring Boot, Node.js, Express, gRPC, Kafka, Raft, React, Next.js, REST APIs
 - **Data and cloud:** PostgreSQL, Redis, DuckDB, AWS, Docker, Kubernetes, Terraform, GitHub Actions
 - **Testing:** pytest, JUnit, Jest, Cypress, k6, chaos testing, linearizability checking
-
-</details>
 
 <details>
 <summary><b>Recognition</b></summary>
