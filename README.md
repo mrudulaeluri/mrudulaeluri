@@ -1,80 +1,64 @@
-# Hi, I am Mrudula!
+# Hi, I'm Mrudula 👋
 
-I am a senior Computer Science undergraduate at Arizona State University with a strong focus on building reliable, secure, and maintainable software systems. I enjoy creating elegant solutions to complex problems, and I pay close attention to details because reliability, performance, and clarity are what turn code into real software.
+**I build AI systems and the backends that keep them running.**
 
-My experience spans full stack web and mobile development, backend systems, databases, and low-level systems programming. I enjoy working across the stack, especially on backend-heavy systems where correctness and long-term maintainability matter.
+MS Computer Science at Arizona State University (accelerated 4+1, BS May 2026, 4.0 GPA). AI Engineer Intern at Mach-AI. Tempe, AZ, open to relocate.
 
-## How I Approach Software Engineering
+[**Portfolio**](https://mrudulaeluri.github.io) · [Resume](https://mrudulaeluri.github.io/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mrudulaeluri/) · [Email](mailto:mrudulaeluri@gmail.com)
 
-I like working on systems where design tradeoffs matter and where performance, security, and failure handling are just as important as functionality itself. I focus on building software that behaves predictably under load and is easy for other engineers to understand and extend.
+I'm looking for **full-time and internship roles in AI and backend engineering.**
 
-I am particularly interested in:
-- Designing secure, extensible backend APIs and services
-- Building features end to end, from data modeling and backend logic to frontend integration
-- Implementing role-based access control and authentication correctly
-- Identifying performance bottlenecks, concurrency issues, and edge cases early in the design phase
-- Writing code that is readable, testable, and maintainable over time
+---
 
-## Featured Projects
+### What I care about
 
-The following projects represent my strongest work and reflect how I design and build systems. Each repository includes a focused README with architecture decisions, implementation details, and setup instructions.
+I like problems where "it works on my laptop" isn't good enough. My projects usually end the same way: I try to break the system on purpose, measure what happens, and write down what held up and what didn't. Chaos tests, crash-recovery runs, adversarial evals and real benchmarks are how I know something works.
 
-### PatientConnect360
-A full stack web and mobile patient portal for home healthcare, supporting patients, clinicians, caregivers, and administrators.  
-Built with React (web), React Native (mobile), and a Node.js and Express backend with secure role-based access and encrypted authentication.  
-Repository: https://github.com/mrudulaeluri29/PatientConnect360
+### Right now
 
-### Membership Portal (ASP.NET)
-A role-based ASP.NET membership portal with secure authentication, authorization, and staff-managed workflows.  
-Focuses on backend security, server-side access control, and clean separation of concerns.  
-Repository: https://github.com/mrudulaeluri29/Membership-Portal-ASPNet
+- **AI Engineer Intern at Mach-AI (DealPilot).** I shipped a production LLM feature that scores and summarizes leads across 1.2M+ business records, with zero parsing failures across 2,000+ replayed responses and 60% fewer unnecessary LLM calls.
+- **Graduate Teaching Assistant at ASU.** I mentor 100 graduate students across 25 project teams on system design.
+- **Academic Officer at The AI Society at ASU.** I co-lead the AI workshop series for 80+ students.
 
-### SkillLedger
-A secure, database-driven platform for internship verification, skill tracking, and role-based workflows.  
-Emphasizes data integrity, authentication, and structured approval pipelines.  
-Repository: https://github.com/mrudulaeluri29/skillledger
+Before that, I was a Software Engineer Intern at Evolve HealthTech Solutions, building authentication, role-based access and PostgreSQL performance work for a healthcare platform.
 
-### Linux Kernel IOCTL Module
-A Linux kernel module enabling block-level USB storage access using IOCTL and the Linux block abstraction.  
-Demonstrates low-level systems programming, kernel interfaces, and careful memory handling in C.  
-Repository: https://github.com/mrudulaeluri29/linux-kernel-ioctl-module
+---
 
-### Autonomous LEGO EV3 Car
-A MATLAB-based control system for a LEGO EV3 vehicle supporting autonomous and manual driving modes.  
-Focuses on control logic, system modeling, and sensor-driven decision making.  
-Repository: https://github.com/mrudulaeluri29/Autonomous-Lego-Car-Project
+### Featured work
 
-### Electric Vehicle Adoption Visualization
-An interactive D3.js data visualization exploring global electric vehicle adoption trends.  
-Focuses on data transformation, visual storytelling, and frontend interaction design.  
-Repository: https://github.com/mrudulaeluri29/electric-vehicle-revolution
+Each project has a full write-up on my portfolio: the problem, the design decisions, the results and the bugs I hit along the way.
 
-## Technical Skills
+| Project | What it does | Proof | Links |
+|---|---|---|---|
+| **SeatSafe** | Fault-tolerant ticket booking in Go: sharded, Raft-replicated, two-phase commit across shards | 6,000 bookings/s at 7.7 ms p99; 500 of 500 chaos runs on AWS with zero double bookings | [Write-up](https://mrudulaeluri.github.io/projects/seatsafe) · [Code](https://github.com/quorum-crew/seatsafe) |
+| **Enterprise AI Copilot** | Permission-aware AI assistant over Google Drive, Slack and PostgreSQL, built with LangGraph and MCP | 0 permission leaks across 400 adversarial questions; 92% answer accuracy | [Write-up](https://mrudulaeluri.github.io/projects/enterprise-ai-copilot) |
+| **Scalable Commerce Engine** | Java microservices that never lose an order, plus an AI log system that explains failures | 0 lost or duplicated orders across 150 chaos runs; 94% of injected failures detected | [Write-up](https://mrudulaeluri.github.io/projects/scalable-commerce-engine) |
+| **ClinicalRAG** | A cost-aware planner that picks which clinical sources a RAG system should query, and in what order | 2.1x answer accuracy over query-all RAG with 78% fewer tokens | [Write-up](https://mrudulaeluri.github.io/projects/clinicalrag) · [Code](https://github.com/clinrag-lab/ClinicalRAG-retrieval-planner) |
+| **Market Simulator** | C++ order book replaying real NASDAQ data, with a Python backtester on top | 85 ns p50 matching; 0 mismatches across 50M fuzzed orders | [Write-up](https://mrudulaeluri.github.io/projects/market-simulator) |
+| **Database Storage Engine** | Crash-safe B+ tree storage engine in C++ with a write-ahead log and MVCC | 0 failures across 2,000 random crash-and-recover runs | [Write-up](https://mrudulaeluri.github.io/projects/database-storage-engine) |
+| **Train-and-Serve LLM** | GPT-style models trained on A100s, then served from my own inference server | 42% model FLOPs utilization; 91% of linear scaling on 4 GPUs | [Write-up](https://mrudulaeluri.github.io/projects/train-and-serve-llm) |
+| **Linux Kernel Modules** | A block-device driver and a zombie-process reaper in C, tested under KASAN, lockdep and kmemleak | 4,228 → 0 kernel memory leaks | [Write-up](https://mrudulaeluri.github.io/projects/linux-kernel-modules) · [Driver](https://github.com/mrudulaeluri/linux-kernel-ioctl-module) · [Reaper](https://github.com/mrudulaeluri/linux-zombie-process-killer) |
 
-**Languages**  
-Java, Python, JavaScript, TypeScript, C, C++, MATLAB
+**More on the portfolio:** [SkillLedger](https://mrudulaeluri.github.io/projects/skillledger) (tamper-evident career verification) · [PatientConnect360](https://mrudulaeluri.github.io/projects/patientconnect360) (role-secured patient portal, 1,091 tests in CI) · [Rap Sheet](https://mrudulaeluri.github.io/projects/rap-sheet) (FDA safety records by text message) · [Freebie Radar](https://mrudulaeluri.github.io/projects/freebie-radar) (consent-first student agents) · [Carryover](https://mrudulaeluri.github.io/projects/carryover) (daily living support for autistic adults) · [Hotel Data Warehouse](https://mrudulaeluri.github.io/projects/hotel-data-warehouse) (one star schema on four warehouses) · [RAG Systems Survey](https://mrudulaeluri.github.io/projects/rag-systems-survey) (survey paper)
 
-**Backend and Systems**  
-Node.js, Express, ASP.NET, REST APIs, Role-Based Access Control, Authentication and Authorization, Linux kernel modules
+---
 
-**Frontend**  
-React, React Native, HTML, CSS, D3.js
+### Toolbox
 
-**Databases**  
-PostgreSQL, MySQL, MongoDB
+- **Languages:** Python, Java, Go, TypeScript, JavaScript, SQL, C, C++
+- **AI and ML:** PyTorch, Hugging Face Transformers, LangGraph, MCP, RAG, pgvector, FAISS, scikit-learn, LightGBM, Amazon Bedrock
+- **Backend and web:** FastAPI, Spring Boot, Node.js, Express, gRPC, Kafka, Raft, React, Next.js, REST APIs
+- **Data and cloud:** PostgreSQL, Redis, DuckDB, AWS, Docker, Kubernetes, Terraform, GitHub Actions
+- **Testing:** pytest, JUnit, Jest, Cypress, k6, chaos testing, linearizability checking, CI eval gates
 
-**Cloud and DevOps**  
-Docker, GitHub Actions, CI/CD pipelines, AWS fundamentals
+---
 
-**Engineering Practices**  
-Clean architecture, secure coding practices, database-driven design, testing, version control
+### Beyond the code
 
-## What I Am Looking For
+- 🥈 **2nd place, DevHacks 2026** at ASU, with Freebie Radar
+- **Selected team, North American AI Challenge 2026**, with Carryover
+- **Hacker, HackPrinceton Fall 2026**, with Rap Sheet
+- **Volunteer, AI Engineer World's Fair 2026**
+- **Dean's List** every semester
 
-I am seeking full-time software engineering or full stack development roles where I can work on real production systems, learn from experienced engineers, and contribute to building reliable and well-designed software. I am especially interested in teams that value strong engineering fundamentals, thoughtful system design, and continuous learning.
-
-## Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/mrudulaeluri
-- Email: elurimrudula@gmail.com  
-- GitHub: https://github.com/mrudulaeluri29
+> *"Make it work, make it right, make it fast."* (Kent Beck)
